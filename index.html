@@ -1,0 +1,20 @@
+<html>
+    <head>
+        <title>Sentiment Analysis</title>
+
+    </head>
+    <body>
+        <form method="post">
+            <textarea name="review" rows="s"cols="50"placeholder="Enter your movie review"></textarea>
+            <button type="submit">predict</button>
+        </form>
+
+        {% if sentiment %} 
+        
+            <h2>Sentiment: {{ sentiment }}</h2>
+
+        {% endif %}
+    </body>
+
+
+</html>
